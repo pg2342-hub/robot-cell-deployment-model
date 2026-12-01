@@ -200,7 +200,7 @@ def build() -> str:
 <title>Robot cell deployment model</title>
 <meta name="description" content="{E(desc)}">
 {CSS}
-.tool{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr)}}
+.tool{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr)}}
 .tool .in{{padding:20px 22px;border-right:1px solid var(--rule)}}
 .tool .out{{padding:20px 24px 22px}}
 .tool h2{{all:unset;display:block;font:300 22px/1.2 var(--serif);margin:0 0 12px}}
