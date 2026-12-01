@@ -1,0 +1,402 @@
+{
+ "0094bc6587ca81c0": {
+  "constraints": [
+   "changeover"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": 35,
+  "safety": false,
+  "summary": "Detergent dispenser kit has three versions at 35 seconds per kit, and the bench must be cleared of old parts when switching versions mid-shift to avoid mix-ups.",
+  "task_id": "T6",
+  "usage": {
+   "input_tokens": 1450,
+   "model": "claude-opus-5-5",
+   "output_tokens": 120,
+   "seconds": 1.3
+  },
+  "variants": 3
+ },
+ "00bb6b23b3f45a81": {
+  "constraints": [],
+  "kits_per_shift": 120,
+  "person_cycle_s": null,
+  "safety": true,
+  "summary": "Service part packing runs about 120 boxes per shift at a bit over a minute each, and the box cutter is kept on a lanyard after a hand cut injury.",
+  "task_id": "T7",
+  "usage": {
+   "input_tokens": 1438,
+   "model": "claude-opus-5-5",
+   "output_tokens": 109,
+   "seconds": 1.29
+  },
+  "variants": null
+ },
+ "05b55947acacc816": {
+  "constraints": [
+   "changeover"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Service part packing switches parts every few boxes due to mixed orders, requiring frequent bench resets, with the heaviest box being a pump of about 2.5 lb.",
+  "task_id": "T7",
+  "usage": {
+   "input_tokens": 1452,
+   "model": "claude-opus-5-5",
+   "output_tokens": 116,
+   "seconds": 1.31
+  },
+  "variants": null
+ },
+ "0b7688b5ab4a6007": {
+  "constraints": [
+   "deformable"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The hose and clamp kit comes in three versions by hose length, the 1.2 m hose tangles, and there is no fixed cycle time because it depends on who is working.",
+  "task_id": "T3",
+  "usage": {
+   "input_tokens": 1443,
+   "model": "claude-opus-5-5",
+   "output_tokens": 115,
+   "seconds": 1.31
+  },
+  "variants": 3
+ },
+ "0dd5c1863b578c99": {
+  "constraints": [
+   "line_stop",
+   "deformable",
+   "label_peel"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": 55,
+  "safety": false,
+  "summary": "The wire harness bag kit has a 55-second standard cycle (up to two minutes with a label jam), and the line stops if harness bags run out, with only 20 minutes of buffer.",
+  "task_id": "T4",
+  "usage": {
+   "input_tokens": 1452,
+   "model": "claude-opus-5-5",
+   "output_tokens": 131,
+   "seconds": 1.43
+  },
+  "variants": null
+ },
+ "0e401f1a63fa91a2": {
+  "constraints": [],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The control board kit lead's priority is zero wrong screws reaching the line, preferring a kit be flagged and held rather than sent out wrong, with no time numbers given.",
+  "task_id": "T1",
+  "usage": {
+   "input_tokens": 1449,
+   "model": "claude-opus-5-5",
+   "output_tokens": 112,
+   "seconds": 1.55
+  },
+  "variants": null
+ },
+ "332be7f4cf506ff4": {
+  "constraints": [
+   "quality_hold"
+  ],
+  "kits_per_shift": 300,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Detergent dispenser kits run 300 per shift and are heavily audited by QA, with one wrong lid putting the lot on hold.",
+  "task_id": "T6",
+  "usage": {
+   "input_tokens": 1439,
+   "model": "claude-opus-5-5",
+   "output_tokens": 108,
+   "seconds": 2.02
+  },
+  "variants": null
+ },
+ "3a3372072923f86e": {
+  "constraints": [
+   "deformable",
+   "fine_force",
+   "line_stop"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Hose and clamp kit where flexible hoses must be coiled into a bag and clamps clicked onto hose ends, and a short kit stops the line within the hour.",
+  "task_id": "T3",
+  "usage": {
+   "input_tokens": 1462,
+   "model": "claude-opus-5-5",
+   "output_tokens": 125,
+   "seconds": 2.25
+  },
+  "variants": null
+ },
+ "3b67f7c7ca3c0f91": {
+  "constraints": [
+   "deformable"
+  ],
+  "kits_per_shift": 300,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The wire harness bag kit needs 300 kits per shift, and each harness must be folded correctly before bagging because the bags tear if overstuffed.",
+  "task_id": "T4",
+  "usage": {
+   "input_tokens": 1439,
+   "model": "claude-opus-5-5",
+   "output_tokens": 110,
+   "seconds": 1.63
+  },
+  "variants": null
+ },
+ "3ed4f1628c09138b": {
+  "constraints": [
+   "heavy_part",
+   "line_stop"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": true,
+  "summary": "Line-side tote refill moves full totes of about 25 pounds, and a late tote starves the station, which is the most common line stop in the area.",
+  "task_id": "T8",
+  "usage": {
+   "input_tokens": 1431,
+   "model": "claude-opus-5-5",
+   "output_tokens": 113,
+   "seconds": 4.98
+  },
+  "variants": null
+ },
+ "66a1772ada4edd73": {
+  "constraints": [
+   "deformable",
+   "label_peel",
+   "quality_hold"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Wire harness bag kitting covers six harness versions, each bag getting a peeled printed label, and a wrong harness puts the whole lot on quality hold.",
+  "task_id": "T4",
+  "usage": {
+   "input_tokens": 1451,
+   "model": "claude-opus-5-5",
+   "output_tokens": 124,
+   "seconds": 1.39
+  },
+  "variants": 6
+ },
+ "71a5464ed1bb435b": {
+  "constraints": [
+   "heavy_part"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": 40,
+  "safety": true,
+  "summary": "Drum bearing kit has two versions (washer and dryer), a current 40-second cycle target, and heavy bearings that lead the kitter to wear a back belt.",
+  "task_id": "T5",
+  "usage": {
+   "input_tokens": 1460,
+   "model": "claude-opus-5-5",
+   "output_tokens": 117,
+   "seconds": 1.55
+  },
+  "variants": 2
+ },
+ "7285171c9675fce5": {
+  "constraints": [],
+  "kits_per_shift": null,
+  "person_cycle_s": 30,
+  "safety": false,
+  "summary": "Second-shift lead says the door hinge hardware kit takes her about 30 seconds (new people take closer to a minute) and a shortage cannot stop the line because half a cart of spare kits is kept.",
+  "task_id": "T2",
+  "usage": {
+   "input_tokens": 1452,
+   "model": "claude-opus-5-5",
+   "output_tokens": 123,
+   "seconds": 1.31
+  },
+  "variants": null
+ },
+ "729eb3452f2813c7": {
+  "constraints": [],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": true,
+  "summary": "The door hinge kitter, who works at the bench right next to where the robot would go, asked whether the robot would have to stop when she walks past, though there is no safety issue today.",
+  "task_id": "T2",
+  "usage": {
+   "input_tokens": 1441,
+   "model": "claude-opus-5-5",
+   "output_tokens": 111,
+   "seconds": 1.41
+  },
+  "variants": null
+ },
+ "8d17113e3551131e": {
+  "constraints": [
+   "esd"
+  ],
+  "kits_per_shift": 300,
+  "person_cycle_s": 45,
+  "safety": false,
+  "summary": "Day-shift kitter builds about 300 control board hardware kits per shift at roughly 45 seconds each, wearing a wrist strap because the boards are static sensitive.",
+  "task_id": "T1",
+  "usage": {
+   "input_tokens": 1462,
+   "model": "claude-opus-5-5",
+   "output_tokens": 117,
+   "seconds": 1.6
+  },
+  "variants": null
+ },
+ "9a4deec756aac2d7": {
+  "constraints": [],
+  "kits_per_shift": 300,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Control board hardware kits are planned at 300 per shift, though night shift observes closer to 280.",
+  "task_id": "T1",
+  "usage": {
+   "input_tokens": 1441,
+   "model": "claude-opus-5-5",
+   "output_tokens": 89,
+   "seconds": 1.36
+  },
+  "variants": null
+ },
+ "a4b16ce09faff464": {
+  "constraints": [
+   "line_stop",
+   "heavy_part"
+  ],
+  "kits_per_shift": 300,
+  "person_cycle_s": 40,
+  "safety": true,
+  "summary": "Drum bearing kits run 300 per shift at about 40 seconds each, a short kit stops the drum line, and there is no buffer because the carts are heavy.",
+  "task_id": "T5",
+  "usage": {
+   "input_tokens": 1443,
+   "model": "claude-opus-5-5",
+   "output_tokens": 121,
+   "seconds": 1.64
+  },
+  "variants": null
+ },
+ "b1f0e5098ed179af": {
+  "constraints": [],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The control board hardware kit now has four versions after the new dryer board added one, and kitters mix up the near-identical screws for versions C and D.",
+  "task_id": "T1",
+  "usage": {
+   "input_tokens": 1447,
+   "model": "claude-opus-5-5",
+   "output_tokens": 102,
+   "seconds": 1.16
+  },
+  "variants": 4
+ },
+ "bb75b1bce44226b5": {
+  "constraints": [
+   "heavy_part"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": true,
+  "summary": "The drum bearing kit requires lifting a roughly ten-pound bearing out of a deep bin, and ergonomics flagged the lift this year.",
+  "task_id": "T5",
+  "usage": {
+   "input_tokens": 1450,
+   "model": "claude-opus-5-5",
+   "output_tokens": 112,
+   "seconds": 1.2
+  },
+  "variants": null
+ },
+ "d2a2750b770fc249": {
+  "constraints": [
+   "fine_force"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The detergent dispenser kit has five small plastic parts with fragile tabs, and the kitter seats the lid clip by thumb so it does not rattle in the tray.",
+  "task_id": "T6",
+  "usage": {
+   "input_tokens": 1451,
+   "model": "claude-opus-5-5",
+   "output_tokens": 117,
+   "seconds": 1.25
+  },
+  "variants": null
+ },
+ "ee56cdf31faa7db8": {
+  "constraints": [],
+  "kits_per_shift": null,
+  "person_cycle_s": 50,
+  "safety": true,
+  "summary": "The hose and clamp kit takes about 50 seconds per cycle, and a guard was added to the bench after a kitter pinched two fingers on the clamp pliers.",
+  "task_id": "T3",
+  "usage": {
+   "input_tokens": 1445,
+   "model": "claude-opus-5-5",
+   "output_tokens": 112,
+   "seconds": 1.22
+  },
+  "variants": null
+ },
+ "f12210c2710f6bab": {
+  "constraints": [
+   "forklift_aisle"
+  ],
+  "kits_per_shift": 90,
+  "person_cycle_s": null,
+  "safety": true,
+  "summary": "Line-side tote refill moves totes from the supermarket rack to the line about 90 trips a shift, crossing an aisle with constant tugger and forklift traffic.",
+  "task_id": "T8",
+  "usage": {
+   "input_tokens": 1453,
+   "model": "claude-opus-5-5",
+   "output_tokens": 120,
+   "seconds": 1.39
+  },
+  "variants": null
+ },
+ "f1283d212d720db7": {
+  "constraints": [],
+  "kits_per_shift": 300,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "The door hinge hardware kit has five parts in two versions, and demand rose from 250 to 300 kits per shift after the line speed increased.",
+  "task_id": "T2",
+  "usage": {
+   "input_tokens": 1445,
+   "model": "claude-opus-5-5",
+   "output_tokens": 103,
+   "seconds": 1.17
+  },
+  "variants": 2
+ },
+ "f58471f7c3cada3e": {
+  "constraints": [
+   "label_peel"
+  ],
+  "kits_per_shift": null,
+  "person_cycle_s": null,
+  "safety": false,
+  "summary": "Service part packing covers twelve different parts that are boxed, taped, and labeled, and the label must be peeled and placed square or the shipping scanner rejects it.",
+  "task_id": "T7",
+  "usage": {
+   "input_tokens": 1445,
+   "model": "claude-opus-5-5",
+   "output_tokens": 115,
+   "seconds": 1.32
+  },
+  "variants": 12
+ }
+}
