@@ -1,0 +1,327 @@
+[
+ {
+  "id": "N01",
+  "note": "Talked to the day-shift kitter on the control board kits. She builds about 300 a shift, roughly 45 seconds each once the bins are full. Wrist strap the whole time, the boards are static sensitive.",
+  "expected": {
+   "task_id": "T1",
+   "kits_per_shift": 300,
+   "person_cycle_s": 45,
+   "variants": null,
+   "constraints": [
+    "esd"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N02",
+  "note": "Control board hardware: there are four versions now, the new dryer board added one. Kitter says the screws for version C and D look almost the same, that is where the mistakes happen.",
+  "expected": {
+   "task_id": "T1",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": 4,
+   "constraints": [],
+   "safety": false
+  }
+ },
+ {
+  "id": "N03",
+  "note": "Hinge kits are the easy ones, everybody says so. Five parts, two versions, we used to need 250 a shift but since the line speed went up it is 300.",
+  "expected": {
+   "task_id": "T2",
+   "kits_per_shift": 300,
+   "person_cycle_s": null,
+   "variants": 2,
+   "constraints": [],
+   "safety": false
+  }
+ },
+ {
+  "id": "N04",
+  "note": "Lead on second shift: hinge kit takes her 30 seconds, new people take closer to a minute. Nothing in there can stop the line, they keep half a cart of spare kits.",
+  "expected": {
+   "task_id": "T2",
+   "kits_per_shift": null,
+   "person_cycle_s": 30,
+   "variants": null,
+   "constraints": [],
+   "safety": false
+  }
+ },
+ {
+  "id": "N05",
+  "note": "Hose and clamp kit. The hoses flop around and have to be coiled into the bag a certain way. The clamp has to click onto the hose end before it goes in. If this kit is short the line is down inside the hour.",
+  "expected": {
+   "task_id": "T3",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "deformable",
+    "fine_force",
+    "line_stop"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N06",
+  "note": "Hose kit cycle is about 50 seconds. One kitter pinched two fingers on the clamp pliers last month, so now there is a guard on the bench.",
+  "expected": {
+   "task_id": "T3",
+   "kits_per_shift": null,
+   "person_cycle_s": 50,
+   "variants": null,
+   "constraints": [],
+   "safety": true
+  }
+ },
+ {
+  "id": "N07",
+  "note": "Harness bags: six harness versions, each gets a printed label peeled off the roll and stuck on the bag. Wrong harness on the line is a quality hold on the whole lot.",
+  "expected": {
+   "task_id": "T4",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": 6,
+   "constraints": [
+    "label_peel",
+    "quality_hold"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N08",
+  "note": "Harness kitter says 55 seconds is the standard but with a label jam it can be two minutes. Line stops if harness bags run out, they only keep 20 minutes of buffer.",
+  "expected": {
+   "task_id": "T4",
+   "kits_per_shift": null,
+   "person_cycle_s": 55,
+   "variants": null,
+   "constraints": [
+    "label_peel",
+    "line_stop"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N09",
+  "note": "Drum bearing kit. The bearing is the heavy one, about ten pounds, they lift it out of a deep bin. Ergonomics flagged it for lifting this year.",
+  "expected": {
+   "task_id": "T5",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "heavy_part"
+   ],
+   "safety": true
+  }
+ },
+ {
+  "id": "N10",
+  "note": "Bearing kits run 300 a shift at about 40 seconds. Short bearing kit stops the drum line, no buffer because the carts are heavy.",
+  "expected": {
+   "task_id": "T5",
+   "kits_per_shift": 300,
+   "person_cycle_s": 40,
+   "variants": null,
+   "constraints": [
+    "line_stop"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N11",
+  "note": "Dispenser kit: five small plastic parts, the tabs snap off if you push too hard, kitter seats the lid clip with her thumb so it does not rattle in the tray.",
+  "expected": {
+   "task_id": "T6",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "fine_force"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N12",
+  "note": "Detergent dispenser, three versions, 35 seconds a kit. When they switch versions mid-shift the old parts have to be cleared off the bench first or they get mixed.",
+  "expected": {
+   "task_id": "T6",
+   "kits_per_shift": null,
+   "person_cycle_s": 35,
+   "variants": 3,
+   "constraints": [
+    "changeover"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N13",
+  "note": "Service parts packing. Twelve different parts go out this way. Box, tape, print the label, peel it and stick it square or the scanner at shipping rejects it.",
+  "expected": {
+   "task_id": "T7",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": 12,
+   "constraints": [
+    "label_peel"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N14",
+  "note": "Packer says 120 boxes a shift, a bit over a minute each. Box cutter is on a lanyard after someone cut a hand.",
+  "expected": {
+   "task_id": "T7",
+   "kits_per_shift": 120,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [],
+   "safety": true
+  }
+ },
+ {
+  "id": "N15",
+  "note": "Tote refill: totes go from the supermarket rack to the line, about 90 trips a shift. The tuggers and forklifts cut through that aisle all day, you have to watch your back.",
+  "expected": {
+   "task_id": "T8",
+   "kits_per_shift": 90,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "forklift_aisle"
+   ],
+   "safety": true
+  }
+ },
+ {
+  "id": "N16",
+  "note": "Full totes are 25 pounds or so. If a tote is late the station starves, that is the most common line stop in this area.",
+  "expected": {
+   "task_id": "T8",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "heavy_part",
+    "line_stop"
+   ],
+   "safety": true
+  }
+ },
+ {
+  "id": "N17",
+  "note": "Night shift on the board kits says the count on nights is lower, maybe 280, but the plan says 300 for every shift and that is what they get measured on.",
+  "expected": {
+   "task_id": "T1",
+   "kits_per_shift": 300,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [],
+   "safety": false
+  }
+ },
+ {
+  "id": "N18",
+  "note": "Hinge kitter asked if the robot would have to stop when she walks past. She works the bench right next to it. No safety issue today, just wants to know.",
+  "expected": {
+   "task_id": "T2",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [],
+   "safety": true
+  }
+ },
+ {
+  "id": "N19",
+  "note": "Hose kit has three versions by hose length. The 1.2 m hose is the one that tangles. No numbers on time, the lead said it depends who is on.",
+  "expected": {
+   "task_id": "T3",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": 3,
+   "constraints": [
+    "deformable"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N20",
+  "note": "Dispenser kits are the ones QA audits most, one wrong lid and the lot is on hold until it is sorted. 300 a shift.",
+  "expected": {
+   "task_id": "T6",
+   "kits_per_shift": 300,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "quality_hold"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N21",
+  "note": "Harness kits: they want 300 a shift. Kitter says bags tear if you stuff them, the harness has to go in folded the right way first.",
+  "expected": {
+   "task_id": "T4",
+   "kits_per_shift": 300,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "deformable"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N22",
+  "note": "Board kit lead: what good looks like for her is zero wrong screws reaching the line. She would rather a kit be flagged and held than go out wrong. No time numbers given.",
+  "expected": {
+   "task_id": "T1",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [],
+   "safety": false
+  }
+ },
+ {
+  "id": "N23",
+  "note": "Service packing changes part every few boxes because orders are mixed, so the bench is reset a lot. The heaviest box is a pump at about two and a half pounds, nothing heavy.",
+  "expected": {
+   "task_id": "T7",
+   "kits_per_shift": null,
+   "person_cycle_s": null,
+   "variants": null,
+   "constraints": [
+    "changeover"
+   ],
+   "safety": false
+  }
+ },
+ {
+  "id": "N24",
+  "note": "Bearing kit: two versions, washer and dryer. Kitter wears a back belt because the bearings are heavy. She said the old target was 45 seconds and engineering cut it to 40 in the spring.",
+  "expected": {
+   "task_id": "T5",
+   "kits_per_shift": null,
+   "person_cycle_s": 40,
+   "variants": 2,
+   "constraints": [
+    "heavy_part"
+   ],
+   "safety": true
+  }
+ }
+]

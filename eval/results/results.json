@@ -1,0 +1,2319 @@
+{
+ "gate": {
+  "pass": 22,
+  "of": 24,
+  "runs": 3,
+  "go": false
+ },
+ "setups": [
+  {
+   "name": "keyword",
+   "rows": [
+    {
+     "id": "N01",
+     "got": {
+      "task_id": "T1",
+      "kits_per_shift": 300,
+      "person_cycle_s": 45,
+      "variants": null,
+      "constraints": [
+       "esd"
+      ],
+      "safety": false,
+      "summary": "Talked to the day-shift kitter on the control board kits"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N02",
+     "got": {
+      "task_id": "T1",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": 4,
+      "constraints": [],
+      "safety": false,
+      "summary": "Control board hardware: there are four versions now, the new dryer board added one"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N03",
+     "got": {
+      "task_id": "T2",
+      "kits_per_shift": 250,
+      "person_cycle_s": null,
+      "variants": 2,
+      "constraints": [],
+      "safety": false,
+      "summary": "Hinge kits are the easy ones, everybody says so"
+     },
+     "passed": false,
+     "critical": true,
+     "problems": [
+      "kits_per_shift 250 is wrong (note says 300)"
+     ]
+    },
+    {
+     "id": "N04",
+     "got": {
+      "task_id": "T2",
+      "kits_per_shift": null,
+      "person_cycle_s": 30,
+      "variants": null,
+      "constraints": [],
+      "safety": false,
+      "summary": "Lead on second shift: hinge kit takes her 30 seconds, new people take closer to a minute"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N05",
+     "got": {
+      "task_id": "T3",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "deformable",
+       "fine_force",
+       "line_stop"
+      ],
+      "safety": false,
+      "summary": "Hose and clamp kit"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N06",
+     "got": {
+      "task_id": "T3",
+      "kits_per_shift": null,
+      "person_cycle_s": 50,
+      "variants": null,
+      "constraints": [
+       "deformable"
+      ],
+      "safety": true,
+      "summary": "Hose kit cycle is about 50 seconds"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N07",
+     "got": {
+      "task_id": "T4",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "deformable",
+       "label_peel",
+       "quality_hold"
+      ],
+      "safety": false,
+      "summary": "Harness bags: six harness versions, each gets a printed label peeled off the roll and stuck on the bag"
+     },
+     "passed": false,
+     "critical": false,
+     "problems": [
+      "variants missing (expected 6)"
+     ]
+    },
+    {
+     "id": "N08",
+     "got": {
+      "task_id": "T4",
+      "kits_per_shift": null,
+      "person_cycle_s": 55,
+      "variants": null,
+      "constraints": [
+       "deformable",
+       "label_peel",
+       "line_stop"
+      ],
+      "safety": false,
+      "summary": "Harness kitter says 55 seconds is the standard but with a label jam it can be two minutes"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N09",
+     "got": {
+      "task_id": "T5",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "heavy_part"
+      ],
+      "safety": false,
+      "summary": "Drum bearing kit"
+     },
+     "passed": false,
+     "critical": true,
+     "problems": [
+      "missed the safety point"
+     ]
+    },
+    {
+     "id": "N10",
+     "got": {
+      "task_id": "T5",
+      "kits_per_shift": 300,
+      "person_cycle_s": 40,
+      "variants": null,
+      "constraints": [
+       "heavy_part"
+      ],
+      "safety": false,
+      "summary": "Bearing kits run 300 a shift at about 40 seconds"
+     },
+     "passed": false,
+     "critical": true,
+     "problems": [
+      "missed that a short kit stops the line",
+      "missing constraint line_stop"
+     ]
+    },
+    {
+     "id": "N11",
+     "got": {
+      "task_id": "T6",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "fine_force"
+      ],
+      "safety": false,
+      "summary": "Dispenser kit: five small plastic parts, the tabs snap off if you push too hard, kitter seats the lid clip with her thumb so it does not rattle in the tray"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N12",
+     "got": {
+      "task_id": "T6",
+      "kits_per_shift": null,
+      "person_cycle_s": 35,
+      "variants": 3,
+      "constraints": [
+       "changeover"
+      ],
+      "safety": false,
+      "summary": "Detergent dispenser, three versions, 35 seconds a kit"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N13",
+     "got": {
+      "task_id": "T7",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "label_peel"
+      ],
+      "safety": false,
+      "summary": "Service parts packing"
+     },
+     "passed": false,
+     "critical": false,
+     "problems": [
+      "variants missing (expected 12)"
+     ]
+    },
+    {
+     "id": "N14",
+     "got": {
+      "task_id": "unknown",
+      "kits_per_shift": 120,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [],
+      "safety": true,
+      "summary": "Packer says 120 boxes a shift, a bit over a minute each"
+     },
+     "passed": false,
+     "critical": false,
+     "problems": [
+      "job unknown (expected T7)"
+     ]
+    },
+    {
+     "id": "N15",
+     "got": {
+      "task_id": "T8",
+      "kits_per_shift": 90,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "forklift_aisle"
+      ],
+      "safety": true,
+      "summary": "Tote refill: totes go from the supermarket rack to the line, about 90 trips a shift"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N16",
+     "got": {
+      "task_id": "T8",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "heavy_part",
+       "line_stop"
+      ],
+      "safety": false,
+      "summary": "Full totes are 25 pounds or so"
+     },
+     "passed": false,
+     "critical": true,
+     "problems": [
+      "missed the safety point"
+     ]
+    },
+    {
+     "id": "N17",
+     "got": {
+      "task_id": "T1",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [],
+      "safety": false,
+      "summary": "Night shift on the board kits says the count on nights is lower, maybe 280, but the plan says 300 for every shift and that is what they get measured on"
+     },
+     "passed": false,
+     "critical": false,
+     "problems": [
+      "kits_per_shift missing (expected 300)"
+     ]
+    },
+    {
+     "id": "N18",
+     "got": {
+      "task_id": "T2",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [],
+      "safety": true,
+      "summary": "Hinge kitter asked if the robot would have to stop when she walks past"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N19",
+     "got": {
+      "task_id": "T3",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": 3,
+      "constraints": [
+       "deformable"
+      ],
+      "safety": false,
+      "summary": "Hose kit has three versions by hose length"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N20",
+     "got": {
+      "task_id": "T6",
+      "kits_per_shift": 300,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "quality_hold"
+      ],
+      "safety": false,
+      "summary": "Dispenser kits are the ones QA audits most, one wrong lid and the lot is on hold until it is sorted"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N21",
+     "got": {
+      "task_id": "T4",
+      "kits_per_shift": 300,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "deformable"
+      ],
+      "safety": false,
+      "summary": "Harness kits: they want 300 a shift"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N22",
+     "got": {
+      "task_id": "T1",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [],
+      "safety": false,
+      "summary": "Board kit lead: what good looks like for her is zero wrong screws reaching the line"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N23",
+     "got": {
+      "task_id": "T7",
+      "kits_per_shift": null,
+      "person_cycle_s": null,
+      "variants": null,
+      "constraints": [
+       "changeover",
+       "heavy_part"
+      ],
+      "safety": false,
+      "summary": "Service packing changes part every few boxes because orders are mixed, so the bench is reset a lot"
+     },
+     "passed": true,
+     "critical": false,
+     "problems": []
+    },
+    {
+     "id": "N24",
+     "got": {
+      "task_id": "T5",
+      "kits_per_shift": null,
+      "person_cycle_s": 45,
+      "variants": 2,
+      "constraints": [
+       "heavy_part"
+      ],
+      "safety": true,
+      "summary": "Bearing kit: two versions, washer and dryer"
+     },
+     "passed": false,
+     "critical": true,
+     "problems": [
+      "person_cycle_s 45 is wrong (note says 40)"
+     ]
+    }
+   ],
+   "passed": 15,
+   "critical": 5,
+   "recorded": 24,
+   "total": 24,
+   "go": false
+  },
+  {
+   "name": "claude_run1",
+   "rows": [
+    {
+     "id": "N01",
+     "missing": true
+    },
+    {
+     "id": "N02",
+     "missing": true
+    },
+    {
+     "id": "N03",
+     "missing": true
+    },
+    {
+     "id": "N04",
+     "missing": true
+    },
+    {
+     "id": "N05",
+     "missing": true
+    },
+    {
+     "id": "N06",
+     "missing": true
+    },
+    {
+     "id": "N07",
+     "missing": true
+    },
+    {
+     "id": "N08",
+     "missing": true
+    },
+    {
+     "id": "N09",
+     "missing": true
+    },
+    {
+     "id": "N10",
+     "missing": true
+    },
+    {
+     "id": "N11",
+     "missing": true
+    },
+    {
+     "id": "N12",
+     "missing": true
+    },
+    {
+     "id": "N13",
+     "missing": true
+    },
+    {
+     "id": "N14",
+     "missing": true
+    },
+    {
+     "id": "N15",
+     "missing": true
+    },
+    {
+     "id": "N16",
+     "missing": true
+    },
+    {
+     "id": "N17",
+     "missing": true
+    },
+    {
+     "id": "N18",
+     "missing": true
+    },
+    {
+     "id": "N19",
+     "missing": true
+    },
+    {
+     "id": "N20",
+     "missing": true
+    },
+    {
+     "id": "N21",
+     "missing": true
+    },
+    {
+     "id": "N22",
+     "missing": true
+    },
+    {
+     "id": "N23",
+     "missing": true
+    },
+    {
+     "id": "N24",
+     "missing": true
+    }
+   ],
+   "passed": 0,
+   "critical": 0,
+   "recorded": 0,
+   "total": 24,
+   "go": false
+  },
+  {
+   "name": "claude_run2",
+   "rows": [
+    {
+     "id": "N01",
+     "missing": true
+    },
+    {
+     "id": "N02",
+     "missing": true
+    },
+    {
+     "id": "N03",
+     "missing": true
+    },
+    {
+     "id": "N04",
+     "missing": true
+    },
+    {
+     "id": "N05",
+     "missing": true
+    },
+    {
+     "id": "N06",
+     "missing": true
+    },
+    {
+     "id": "N07",
+     "missing": true
+    },
+    {
+     "id": "N08",
+     "missing": true
+    },
+    {
+     "id": "N09",
+     "missing": true
+    },
+    {
+     "id": "N10",
+     "missing": true
+    },
+    {
+     "id": "N11",
+     "missing": true
+    },
+    {
+     "id": "N12",
+     "missing": true
+    },
+    {
+     "id": "N13",
+     "missing": true
+    },
+    {
+     "id": "N14",
+     "missing": true
+    },
+    {
+     "id": "N15",
+     "missing": true
+    },
+    {
+     "id": "N16",
+     "missing": true
+    },
+    {
+     "id": "N17",
+     "missing": true
+    },
+    {
+     "id": "N18",
+     "missing": true
+    },
+    {
+     "id": "N19",
+     "missing": true
+    },
+    {
+     "id": "N20",
+     "missing": true
+    },
+    {
+     "id": "N21",
+     "missing": true
+    },
+    {
+     "id": "N22",
+     "missing": true
+    },
+    {
+     "id": "N23",
+     "missing": true
+    },
+    {
+     "id": "N24",
+     "missing": true
+    }
+   ],
+   "passed": 0,
+   "critical": 0,
+   "recorded": 0,
+   "total": 24,
+   "go": false
+  },
+  {
+   "name": "claude_run3",
+   "rows": [
+    {
+     "id": "N01",
+     "missing": true
+    },
+    {
+     "id": "N02",
+     "missing": true
+    },
+    {
+     "id": "N03",
+     "missing": true
+    },
+    {
+     "id": "N04",
+     "missing": true
+    },
+    {
+     "id": "N05",
+     "missing": true
+    },
+    {
+     "id": "N06",
+     "missing": true
+    },
+    {
+     "id": "N07",
+     "missing": true
+    },
+    {
+     "id": "N08",
+     "missing": true
+    },
+    {
+     "id": "N09",
+     "missing": true
+    },
+    {
+     "id": "N10",
+     "missing": true
+    },
+    {
+     "id": "N11",
+     "missing": true
+    },
+    {
+     "id": "N12",
+     "missing": true
+    },
+    {
+     "id": "N13",
+     "missing": true
+    },
+    {
+     "id": "N14",
+     "missing": true
+    },
+    {
+     "id": "N15",
+     "missing": true
+    },
+    {
+     "id": "N16",
+     "missing": true
+    },
+    {
+     "id": "N17",
+     "missing": true
+    },
+    {
+     "id": "N18",
+     "missing": true
+    },
+    {
+     "id": "N19",
+     "missing": true
+    },
+    {
+     "id": "N20",
+     "missing": true
+    },
+    {
+     "id": "N21",
+     "missing": true
+    },
+    {
+     "id": "N22",
+     "missing": true
+    },
+    {
+     "id": "N23",
+     "missing": true
+    },
+    {
+     "id": "N24",
+     "missing": true
+    }
+   ],
+   "passed": 0,
+   "critical": 0,
+   "recorded": 0,
+   "total": 24,
+   "go": false
+  }
+ ],
+ "cases": [
+  {
+   "id": "N01",
+   "note": "Talked to the day-shift kitter on the control board kits. She builds about 300 a shift, roughly 45 seconds each once the bins are full. Wrist strap the whole time, the boards are static sensitive.",
+   "expected": {
+    "task_id": "T1",
+    "kits_per_shift": 300,
+    "person_cycle_s": 45,
+    "variants": null,
+    "constraints": [
+     "esd"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N02",
+   "note": "Control board hardware: there are four versions now, the new dryer board added one. Kitter says the screws for version C and D look almost the same, that is where the mistakes happen.",
+   "expected": {
+    "task_id": "T1",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": 4,
+    "constraints": [],
+    "safety": false
+   }
+  },
+  {
+   "id": "N03",
+   "note": "Hinge kits are the easy ones, everybody says so. Five parts, two versions, we used to need 250 a shift but since the line speed went up it is 300.",
+   "expected": {
+    "task_id": "T2",
+    "kits_per_shift": 300,
+    "person_cycle_s": null,
+    "variants": 2,
+    "constraints": [],
+    "safety": false
+   }
+  },
+  {
+   "id": "N04",
+   "note": "Lead on second shift: hinge kit takes her 30 seconds, new people take closer to a minute. Nothing in there can stop the line, they keep half a cart of spare kits.",
+   "expected": {
+    "task_id": "T2",
+    "kits_per_shift": null,
+    "person_cycle_s": 30,
+    "variants": null,
+    "constraints": [],
+    "safety": false
+   }
+  },
+  {
+   "id": "N05",
+   "note": "Hose and clamp kit. The hoses flop around and have to be coiled into the bag a certain way. The clamp has to click onto the hose end before it goes in. If this kit is short the line is down inside the hour.",
+   "expected": {
+    "task_id": "T3",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "deformable",
+     "fine_force",
+     "line_stop"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N06",
+   "note": "Hose kit cycle is about 50 seconds. One kitter pinched two fingers on the clamp pliers last month, so now there is a guard on the bench.",
+   "expected": {
+    "task_id": "T3",
+    "kits_per_shift": null,
+    "person_cycle_s": 50,
+    "variants": null,
+    "constraints": [],
+    "safety": true
+   }
+  },
+  {
+   "id": "N07",
+   "note": "Harness bags: six harness versions, each gets a printed label peeled off the roll and stuck on the bag. Wrong harness on the line is a quality hold on the whole lot.",
+   "expected": {
+    "task_id": "T4",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": 6,
+    "constraints": [
+     "label_peel",
+     "quality_hold"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N08",
+   "note": "Harness kitter says 55 seconds is the standard but with a label jam it can be two minutes. Line stops if harness bags run out, they only keep 20 minutes of buffer.",
+   "expected": {
+    "task_id": "T4",
+    "kits_per_shift": null,
+    "person_cycle_s": 55,
+    "variants": null,
+    "constraints": [
+     "label_peel",
+     "line_stop"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N09",
+   "note": "Drum bearing kit. The bearing is the heavy one, about ten pounds, they lift it out of a deep bin. Ergonomics flagged it for lifting this year.",
+   "expected": {
+    "task_id": "T5",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "heavy_part"
+    ],
+    "safety": true
+   }
+  },
+  {
+   "id": "N10",
+   "note": "Bearing kits run 300 a shift at about 40 seconds. Short bearing kit stops the drum line, no buffer because the carts are heavy.",
+   "expected": {
+    "task_id": "T5",
+    "kits_per_shift": 300,
+    "person_cycle_s": 40,
+    "variants": null,
+    "constraints": [
+     "line_stop"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N11",
+   "note": "Dispenser kit: five small plastic parts, the tabs snap off if you push too hard, kitter seats the lid clip with her thumb so it does not rattle in the tray.",
+   "expected": {
+    "task_id": "T6",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "fine_force"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N12",
+   "note": "Detergent dispenser, three versions, 35 seconds a kit. When they switch versions mid-shift the old parts have to be cleared off the bench first or they get mixed.",
+   "expected": {
+    "task_id": "T6",
+    "kits_per_shift": null,
+    "person_cycle_s": 35,
+    "variants": 3,
+    "constraints": [
+     "changeover"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N13",
+   "note": "Service parts packing. Twelve different parts go out this way. Box, tape, print the label, peel it and stick it square or the scanner at shipping rejects it.",
+   "expected": {
+    "task_id": "T7",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": 12,
+    "constraints": [
+     "label_peel"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N14",
+   "note": "Packer says 120 boxes a shift, a bit over a minute each. Box cutter is on a lanyard after someone cut a hand.",
+   "expected": {
+    "task_id": "T7",
+    "kits_per_shift": 120,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [],
+    "safety": true
+   }
+  },
+  {
+   "id": "N15",
+   "note": "Tote refill: totes go from the supermarket rack to the line, about 90 trips a shift. The tuggers and forklifts cut through that aisle all day, you have to watch your back.",
+   "expected": {
+    "task_id": "T8",
+    "kits_per_shift": 90,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "forklift_aisle"
+    ],
+    "safety": true
+   }
+  },
+  {
+   "id": "N16",
+   "note": "Full totes are 25 pounds or so. If a tote is late the station starves, that is the most common line stop in this area.",
+   "expected": {
+    "task_id": "T8",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "heavy_part",
+     "line_stop"
+    ],
+    "safety": true
+   }
+  },
+  {
+   "id": "N17",
+   "note": "Night shift on the board kits says the count on nights is lower, maybe 280, but the plan says 300 for every shift and that is what they get measured on.",
+   "expected": {
+    "task_id": "T1",
+    "kits_per_shift": 300,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [],
+    "safety": false
+   }
+  },
+  {
+   "id": "N18",
+   "note": "Hinge kitter asked if the robot would have to stop when she walks past. She works the bench right next to it. No safety issue today, just wants to know.",
+   "expected": {
+    "task_id": "T2",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [],
+    "safety": true
+   }
+  },
+  {
+   "id": "N19",
+   "note": "Hose kit has three versions by hose length. The 1.2 m hose is the one that tangles. No numbers on time, the lead said it depends who is on.",
+   "expected": {
+    "task_id": "T3",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": 3,
+    "constraints": [
+     "deformable"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N20",
+   "note": "Dispenser kits are the ones QA audits most, one wrong lid and the lot is on hold until it is sorted. 300 a shift.",
+   "expected": {
+    "task_id": "T6",
+    "kits_per_shift": 300,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "quality_hold"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N21",
+   "note": "Harness kits: they want 300 a shift. Kitter says bags tear if you stuff them, the harness has to go in folded the right way first.",
+   "expected": {
+    "task_id": "T4",
+    "kits_per_shift": 300,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "deformable"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N22",
+   "note": "Board kit lead: what good looks like for her is zero wrong screws reaching the line. She would rather a kit be flagged and held than go out wrong. No time numbers given.",
+   "expected": {
+    "task_id": "T1",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [],
+    "safety": false
+   }
+  },
+  {
+   "id": "N23",
+   "note": "Service packing changes part every few boxes because orders are mixed, so the bench is reset a lot. The heaviest box is a pump at about two and a half pounds, nothing heavy.",
+   "expected": {
+    "task_id": "T7",
+    "kits_per_shift": null,
+    "person_cycle_s": null,
+    "variants": null,
+    "constraints": [
+     "changeover"
+    ],
+    "safety": false
+   }
+  },
+  {
+   "id": "N24",
+   "note": "Bearing kit: two versions, washer and dryer. Kitter wears a back belt because the bearings are heavy. She said the old target was 45 seconds and engineering cut it to 40 in the spring.",
+   "expected": {
+    "task_id": "T5",
+    "kits_per_shift": null,
+    "person_cycle_s": 40,
+    "variants": 2,
+    "constraints": [
+     "heavy_part"
+    ],
+    "safety": true
+   }
+  }
+ ],
+ "cost": {
+  "calls": 0,
+  "usd_total": 0.0,
+  "usd_per_note": null,
+  "median_seconds": null
+ },
+ "fit": [
+  {
+   "id": "T1",
+   "name": "Control board hardware kit",
+   "score": 89,
+   "blockers": [],
+   "reasons": [
+    "-5 static-safe handling; needs a grounded cell",
+    "-6 4 kit versions"
+   ],
+   "person_hours_per_shift": 3.75,
+   "verdict": "pilot candidate"
+  },
+  {
+   "id": "T6",
+   "name": "Detergent dispenser kit",
+   "score": 87,
+   "blockers": [],
+   "reasons": [
+    "-10 seats a clip or connector by feel",
+    "-3 3 kit versions"
+   ],
+   "person_hours_per_shift": 2.92,
+   "verdict": "pilot candidate"
+  },
+  {
+   "id": "T2",
+   "name": "Door hinge hardware kit",
+   "score": 100,
+   "blockers": [],
+   "reasons": [],
+   "person_hours_per_shift": 2.5,
+   "verdict": "pilot candidate"
+  },
+  {
+   "id": "T4",
+   "name": "Wire harness bag kit",
+   "score": 48,
+   "blockers": [],
+   "reasons": [
+    "-15 flexible parts (hoses, harnesses, bags)",
+    "-15 peels and places a printed label",
+    "-10 a missed kit stops the main line within the hour; needs a buffer",
+    "-12 6 kit versions"
+   ],
+   "person_hours_per_shift": 4.58,
+   "verdict": "later phase"
+  },
+  {
+   "id": "T3",
+   "name": "Hose and clamp kit",
+   "score": 62,
+   "blockers": [],
+   "reasons": [
+    "-15 flexible parts (hoses, harnesses, bags)",
+    "-10 seats a clip or connector by feel",
+    "-10 a missed kit stops the main line within the hour; needs a buffer",
+    "-3 3 kit versions"
+   ],
+   "person_hours_per_shift": 4.17,
+   "verdict": "later phase"
+  },
+  {
+   "id": "T7",
+   "name": "Service part packing",
+   "score": 55,
+   "blockers": [],
+   "reasons": [
+    "-15 peels and places a printed label",
+    "-30 12 kit versions"
+   ],
+   "person_hours_per_shift": 2.33,
+   "verdict": "later phase"
+  },
+  {
+   "id": "T5",
+   "name": "Drum bearing kit",
+   "score": 90,
+   "blockers": [
+    "heaviest part 4.5 kg is over the 3.0 kg hand payload"
+   ],
+   "reasons": [
+    "-10 a missed kit stops the main line within the hour; needs a buffer"
+   ],
+   "person_hours_per_shift": 3.33,
+   "verdict": "not for the pilot"
+  },
+  {
+   "id": "T8",
+   "name": "Line-side tote refill",
+   "score": 72,
+   "blockers": [
+    "heaviest part 12.0 kg is over the 3.0 kg hand payload",
+    "crosses a live forklift aisle"
+   ],
+   "reasons": [
+    "-10 a missed kit stops the main line within the hour; needs a buffer",
+    "-18 8 kit versions"
+   ],
+   "person_hours_per_shift": 3.0,
+   "verdict": "not for the pilot"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "T1",
+   "name": "Control board hardware kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 45,
+   "parts": 7,
+   "variants": 4,
+   "max_part_kg": 0.4,
+   "deformable": false,
+   "fine_force": false,
+   "label_peel": false,
+   "forklift_aisle": false,
+   "esd": true,
+   "line_stop": false
+  },
+  {
+   "id": "T2",
+   "name": "Door hinge hardware kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 30,
+   "parts": 5,
+   "variants": 2,
+   "max_part_kg": 0.3,
+   "deformable": false,
+   "fine_force": false,
+   "label_peel": false,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": false
+  },
+  {
+   "id": "T3",
+   "name": "Hose and clamp kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 50,
+   "parts": 6,
+   "variants": 3,
+   "max_part_kg": 0.6,
+   "deformable": true,
+   "fine_force": true,
+   "label_peel": false,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": true
+  },
+  {
+   "id": "T4",
+   "name": "Wire harness bag kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 55,
+   "parts": 4,
+   "variants": 6,
+   "max_part_kg": 0.5,
+   "deformable": true,
+   "fine_force": false,
+   "label_peel": true,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": true
+  },
+  {
+   "id": "T5",
+   "name": "Drum bearing kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 40,
+   "parts": 3,
+   "variants": 2,
+   "max_part_kg": 4.5,
+   "deformable": false,
+   "fine_force": false,
+   "label_peel": false,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": true
+  },
+  {
+   "id": "T6",
+   "name": "Detergent dispenser kit",
+   "kits_per_shift": 300,
+   "person_cycle_s": 35,
+   "parts": 5,
+   "variants": 3,
+   "max_part_kg": 0.2,
+   "deformable": false,
+   "fine_force": true,
+   "label_peel": false,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": false
+  },
+  {
+   "id": "T7",
+   "name": "Service part packing",
+   "kits_per_shift": 120,
+   "person_cycle_s": 70,
+   "parts": 3,
+   "variants": 12,
+   "max_part_kg": 1.2,
+   "deformable": false,
+   "fine_force": false,
+   "label_peel": true,
+   "forklift_aisle": false,
+   "esd": false,
+   "line_stop": false
+  },
+  {
+   "id": "T8",
+   "name": "Line-side tote refill",
+   "kits_per_shift": 90,
+   "person_cycle_s": 120,
+   "parts": 1,
+   "variants": 8,
+   "max_part_kg": 12.0,
+   "deformable": false,
+   "fine_force": false,
+   "label_peel": false,
+   "forklift_aisle": true,
+   "esd": false,
+   "line_stop": true
+  }
+ ],
+ "robot": {
+  "payload_kg_per_hand": 3.0,
+  "can_share_forklift_aisle": false
+ },
+ "assumptions": {
+  "shift_hours": 8.0,
+  "paid_break_hours": 0.75,
+  "shifts_per_day": 3,
+  "days_per_year": 250,
+  "loaded_labor_per_hour": 32.0,
+  "speed_vs_person": 1.4,
+  "robot_uptime": 0.85,
+  "interventions_per_100_kits": 2.0,
+  "minutes_per_intervention": 3.0,
+  "robots_per_operator": 4,
+  "operator_attention": 0.25,
+  "robot_cost_per_year": 36000.0,
+  "hand_life_weeks": 3.0,
+  "hand_cost": 1200.0,
+  "support_cost_per_year": 8000.0,
+  "integration_one_time": 90000.0
+ },
+ "targets": {
+  "hand_life_weeks": 12.0,
+  "speed_vs_person": 1.2,
+  "interventions_per_100_kits": 1.0
+ },
+ "pilot_task": "T1",
+ "model_today": {
+  "kits_per_shift": 300,
+  "robots": 1,
+  "utilization": 0.8519,
+  "person_hours_per_shift": 3.75,
+  "person_hours_year": 2812.5,
+  "labor_value": 90000.0,
+  "intervention_hours_year": 225.0,
+  "operator_hours_year": 564.8,
+  "operator_cost": 18075.0,
+  "hands_per_year": 65.62,
+  "hand_cost": 78750.0,
+  "robot_cost": 36000.0,
+  "support_cost": 8000.0,
+  "annual_cost": 140825.0,
+  "net_per_year": -50825.0,
+  "payback_months": null,
+  "breakeven_hand_weeks": 8.46
+ },
+ "model_targets": {
+  "kits_per_shift": 300,
+  "robots": 1,
+  "utilization": 0.7302,
+  "person_hours_per_shift": 3.75,
+  "person_hours_year": 2812.5,
+  "labor_value": 90000.0,
+  "intervention_hours_year": 112.5,
+  "operator_hours_year": 452.3,
+  "operator_cost": 14475.0,
+  "hands_per_year": 14.06,
+  "hand_cost": 16875.0,
+  "robot_cost": 36000.0,
+  "support_cost": 8000.0,
+  "annual_cost": 75350.0,
+  "net_per_year": 14650.0,
+  "payback_months": 73.7,
+  "breakeven_hand_weeks": 6.42
+ },
+ "has_to_be_true": {
+  "hand_life_weeks": {
+   "now": 3.0,
+   "breakeven": 8.46,
+   "payback_24m": null
+  },
+  "speed_vs_person": {
+   "now": 1.4,
+   "breakeven": null,
+   "payback_24m": null
+  },
+  "interventions_per_100_kits": {
+   "now": 2.0,
+   "breakeven": null,
+   "payback_24m": null
+  },
+  "robot_cost_per_year": {
+   "now": 36000.0,
+   "breakeven": null,
+   "payback_24m": null
+  }
+ },
+ "curve_today": [
+  {
+   "weeks": 1,
+   "net": -208325.0
+  },
+  {
+   "weeks": 2,
+   "net": -90200.0
+  },
+  {
+   "weeks": 3,
+   "net": -50825.0
+  },
+  {
+   "weeks": 4,
+   "net": -31137.5
+  },
+  {
+   "weeks": 6,
+   "net": -11450.0
+  },
+  {
+   "weeks": 8,
+   "net": -1606.25
+  },
+  {
+   "weeks": 10,
+   "net": 4300.0
+  },
+  {
+   "weeks": 12,
+   "net": 8237.5
+  },
+  {
+   "weeks": 16,
+   "net": 13159.38
+  },
+  {
+   "weeks": 20,
+   "net": 16112.5
+  },
+  {
+   "weeks": 26,
+   "net": 18838.46
+  },
+  {
+   "weeks": 39,
+   "net": 21867.31
+  },
+  {
+   "weeks": 52,
+   "net": 23381.73
+  }
+ ],
+ "curve_parity": [
+  {
+   "weeks": 1,
+   "net": -140825.0
+  },
+  {
+   "weeks": 2,
+   "net": -56450.0
+  },
+  {
+   "weeks": 3,
+   "net": -28325.0
+  },
+  {
+   "weeks": 4,
+   "net": -14262.5
+  },
+  {
+   "weeks": 6,
+   "net": -200.0
+  },
+  {
+   "weeks": 8,
+   "net": 6831.25
+  },
+  {
+   "weeks": 10,
+   "net": 11050.0
+  },
+  {
+   "weeks": 12,
+   "net": 13862.5
+  },
+  {
+   "weeks": 16,
+   "net": 17378.12
+  },
+  {
+   "weeks": 20,
+   "net": 19487.5
+  },
+  {
+   "weeks": 26,
+   "net": 21434.62
+  },
+  {
+   "weeks": 39,
+   "net": 23598.08
+  },
+  {
+   "weeks": 52,
+   "net": 24679.81
+  }
+ ],
+ "pilot": {
+  "days": [
+   {
+    "day": 1,
+    "phase": "shadow",
+    "kits": 864,
+    "kit_errors": 10,
+    "interventions": 35,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9884,
+    "interventions_per_100": 4.05,
+    "throughput_vs_plan": 0.96,
+    "minutes_between_interventions": 37.3,
+    "hand_hours": 15.1,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 2,
+    "phase": "shadow",
+    "kits": 867,
+    "kit_errors": 9,
+    "interventions": 33,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9896,
+    "interventions_per_100": 3.81,
+    "throughput_vs_plan": 0.963,
+    "minutes_between_interventions": 39.5,
+    "hand_hours": 15.2,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 3,
+    "phase": "shadow",
+    "kits": 869,
+    "kit_errors": 8,
+    "interventions": 30,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9908,
+    "interventions_per_100": 3.45,
+    "throughput_vs_plan": 0.966,
+    "minutes_between_interventions": 43.5,
+    "hand_hours": 15.2,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 4,
+    "phase": "shadow",
+    "kits": 877,
+    "kit_errors": 7,
+    "interventions": 25,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.992,
+    "interventions_per_100": 2.85,
+    "throughput_vs_plan": 0.974,
+    "minutes_between_interventions": 52.2,
+    "hand_hours": 15.3,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 5,
+    "phase": "shadow",
+    "kits": 885,
+    "kit_errors": 6,
+    "interventions": 25,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9932,
+    "interventions_per_100": 2.82,
+    "throughput_vs_plan": 0.983,
+    "minutes_between_interventions": 52.2,
+    "hand_hours": 15.5,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 6,
+    "phase": "shadow",
+    "kits": 849,
+    "kit_errors": 5,
+    "interventions": 30,
+    "unplanned_hand_swaps": 1,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9941,
+    "interventions_per_100": 3.53,
+    "throughput_vs_plan": 0.943,
+    "minutes_between_interventions": 43.5,
+    "hand_hours": 14.9,
+    "note": "Left hand swapped mid-shift; grip slipping on small screws",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": false
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 7,
+    "phase": "shadow",
+    "kits": 911,
+    "kit_errors": 5,
+    "interventions": 17,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9945,
+    "interventions_per_100": 1.87,
+    "throughput_vs_plan": 1.012,
+    "minutes_between_interventions": 76.8,
+    "hand_hours": 15.9,
+    "note": "",
+    "checks": {
+     "accuracy": false,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 8,
+    "phase": "shadow",
+    "kits": 908,
+    "kit_errors": 3,
+    "interventions": 15,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.65,
+    "throughput_vs_plan": 1.009,
+    "minutes_between_interventions": 87.0,
+    "hand_hours": 15.9,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 1
+   },
+   {
+    "day": 9,
+    "phase": "shadow",
+    "kits": 915,
+    "kit_errors": 2,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.017,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 2
+   },
+   {
+    "day": 10,
+    "phase": "shadow",
+    "kits": 919,
+    "kit_errors": 3,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.021,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 3
+   },
+   {
+    "day": 11,
+    "phase": "shadow",
+    "kits": 919,
+    "kit_errors": 3,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.09,
+    "throughput_vs_plan": 1.021,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 4
+   },
+   {
+    "day": 12,
+    "phase": "shadow",
+    "kits": 914,
+    "kit_errors": 2,
+    "interventions": 8,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 0.88,
+    "throughput_vs_plan": 1.016,
+    "minutes_between_interventions": 163.1,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 5
+   },
+   {
+    "day": 13,
+    "phase": "live",
+    "kits": 915,
+    "kit_errors": 3,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.09,
+    "throughput_vs_plan": 1.017,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 1
+   },
+   {
+    "day": 14,
+    "phase": "live",
+    "kits": 915,
+    "kit_errors": 3,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.09,
+    "throughput_vs_plan": 1.017,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 2
+   },
+   {
+    "day": 15,
+    "phase": "live",
+    "kits": 914,
+    "kit_errors": 3,
+    "interventions": 11,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.2,
+    "throughput_vs_plan": 1.016,
+    "minutes_between_interventions": 118.6,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 3
+   },
+   {
+    "day": 16,
+    "phase": "live",
+    "kits": 923,
+    "kit_errors": 3,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.08,
+    "throughput_vs_plan": 1.026,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.2,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 4
+   },
+   {
+    "day": 17,
+    "phase": "live",
+    "kits": 855,
+    "kit_errors": 9,
+    "interventions": 29,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9895,
+    "interventions_per_100": 3.39,
+    "throughput_vs_plan": 0.95,
+    "minutes_between_interventions": 45.0,
+    "hand_hours": 15.0,
+    "note": "New board version added with one day's notice; robot not yet trained on it",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 18,
+    "phase": "live",
+    "kits": 922,
+    "kit_errors": 6,
+    "interventions": 24,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9935,
+    "interventions_per_100": 2.6,
+    "throughput_vs_plan": 1.024,
+    "minutes_between_interventions": 54.4,
+    "hand_hours": 16.1,
+    "note": "Post-training on the new version; second shift back to normal",
+    "checks": {
+     "accuracy": false,
+     "interventions": false,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 19,
+    "phase": "live",
+    "kits": 875,
+    "kit_errors": 2,
+    "interventions": 17,
+    "unplanned_hand_swaps": 1,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9977,
+    "interventions_per_100": 1.94,
+    "throughput_vs_plan": 0.972,
+    "minutes_between_interventions": 76.8,
+    "hand_hours": 15.3,
+    "note": "Right hand fingertip sensor failed early; swapped from spares",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": false,
+     "mtbi": true,
+     "safety": true,
+     "hands": false
+    },
+    "passed": false,
+    "streak": 0
+   },
+   {
+    "day": 20,
+    "phase": "live",
+    "kits": 919,
+    "kit_errors": 3,
+    "interventions": 11,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.2,
+    "throughput_vs_plan": 1.021,
+    "minutes_between_interventions": 118.6,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 1
+   },
+   {
+    "day": 21,
+    "phase": "live",
+    "kits": 921,
+    "kit_errors": 3,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.023,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 2
+   },
+   {
+    "day": 22,
+    "phase": "live",
+    "kits": 917,
+    "kit_errors": 3,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.09,
+    "throughput_vs_plan": 1.019,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 3
+   },
+   {
+    "day": 23,
+    "phase": "live",
+    "kits": 918,
+    "kit_errors": 3,
+    "interventions": 12,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.31,
+    "throughput_vs_plan": 1.02,
+    "minutes_between_interventions": 108.8,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 4
+   },
+   {
+    "day": 24,
+    "phase": "live",
+    "kits": 921,
+    "kit_errors": 3,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.023,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 5
+   },
+   {
+    "day": 25,
+    "phase": "live",
+    "kits": 923,
+    "kit_errors": 3,
+    "interventions": 12,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 1.3,
+    "throughput_vs_plan": 1.026,
+    "minutes_between_interventions": 108.8,
+    "hand_hours": 16.2,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 6
+   },
+   {
+    "day": 26,
+    "phase": "live",
+    "kits": 920,
+    "kit_errors": 2,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 1.09,
+    "throughput_vs_plan": 1.022,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 7
+   },
+   {
+    "day": 27,
+    "phase": "live",
+    "kits": 913,
+    "kit_errors": 2,
+    "interventions": 10,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 1.1,
+    "throughput_vs_plan": 1.014,
+    "minutes_between_interventions": 130.5,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 8
+   },
+   {
+    "day": 28,
+    "phase": "live",
+    "kits": 922,
+    "kit_errors": 2,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.024,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.1,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 9
+   },
+   {
+    "day": 29,
+    "phase": "live",
+    "kits": 916,
+    "kit_errors": 2,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9978,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.018,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 10
+   },
+   {
+    "day": 30,
+    "phase": "live",
+    "kits": 917,
+    "kit_errors": 3,
+    "interventions": 9,
+    "unplanned_hand_swaps": 0,
+    "robot_safety_stops": 0,
+    "kit_accuracy": 0.9967,
+    "interventions_per_100": 0.98,
+    "throughput_vs_plan": 1.019,
+    "minutes_between_interventions": 145.0,
+    "hand_hours": 16.0,
+    "note": "",
+    "checks": {
+     "accuracy": true,
+     "interventions": true,
+     "throughput": true,
+     "mtbi": true,
+     "safety": true,
+     "hands": true
+    },
+    "passed": true,
+    "streak": 11
+   }
+  ],
+  "criteria": [
+   {
+    "id": "accuracy",
+    "label": "Kit accuracy at the check station",
+    "field": "kit_accuracy",
+    "op": ">=",
+    "threshold": 0.995
+   },
+   {
+    "id": "interventions",
+    "label": "Interventions per 100 kits",
+    "field": "interventions_per_100",
+    "op": "<=",
+    "threshold": 2.0
+   },
+   {
+    "id": "throughput",
+    "label": "Kits built vs the shift plan",
+    "field": "throughput_vs_plan",
+    "op": ">=",
+    "threshold": 1.0
+   },
+   {
+    "id": "mtbi",
+    "label": "Minutes between interventions",
+    "field": "minutes_between_interventions",
+    "op": ">=",
+    "threshold": 30.0
+   },
+   {
+    "id": "safety",
+    "label": "Safety stops caused by the robot",
+    "field": "robot_safety_stops",
+    "op": "==",
+    "threshold": 0
+   },
+   {
+    "id": "hands",
+    "label": "Unplanned hand swaps",
+    "field": "unplanned_hand_swaps",
+    "op": "==",
+    "threshold": 0
+   }
+  ],
+  "shadow_gate_day": 12,
+  "live_gate_day": 29,
+  "go_live": true,
+  "next_cell": true,
+  "live_days_passed": 15,
+  "live_days": 18,
+  "hand_hours_total": 474.6,
+  "unplanned_hand_swaps": 2
+ }
+}
